@@ -349,7 +349,7 @@ details[open]::details-content {
     cursor: pointer;
 }
 
-.state:active {
+.state:active:not(.no-active) {
     transition: 0.04s ease-in-out 0s;
     background: linear-gradient(rgba(255, 255, 255, 0.1) 0%, rgba(255, 255, 255, 0.2) 30%, rgba(255, 255, 255, 0.2), 50%, rgba(255, 255, 255, 0.1) 100%);
     transform: translateY(-2px);
@@ -377,7 +377,7 @@ details[open]::details-content {
     cursor: pointer;
 }
 
-.not-block:active {
+.not-block:active:not(.no-active) {
     transition: 0.04s ease-in-out 0s;
     background: linear-gradient(rgba(255, 255, 255, 0.1) 0%, rgba(255, 255, 255, 0.2) 30%, rgba(255, 255, 255, 0.2), 50%, rgba(255, 255, 255, 0.1) 100%);
     transform: translateY(-2px);
@@ -483,7 +483,7 @@ details[open]::details-content {
     cursor: pointer;
 }
 
-.trigger:active, .not-block:active, .not-tile:active {
+.trigger:active:not(.no-active), .not-block:active:not(.no-active), .not-tile:active:not(.no-active) {
     transition: 0.04s ease-in-out 0s;
     background: linear-gradient(rgba(255, 255, 255, 0.1) 0%, rgba(255, 255, 255, 0.2) 30%, rgba(255, 255, 255, 0.2), 50%, rgba(255, 255, 255, 0.1) 100%);
     transform: translateY(-2px);
@@ -504,7 +504,7 @@ details[open]::details-content {
     background: var(--panel);
 }
 
-.subsystem:active {
+.subsystem:active:not(.no-active) {
     transition: 0.04s ease-in-out 0s;
     background: linear-gradient(rgba(255, 255, 255, 0.1) 0%, rgba(255, 255, 255, 0.2) 30%, rgba(255, 255, 255, 0.2), 50%, rgba(255, 255, 255, 0.1) 100%);
     transform: translateY(-2px);
@@ -961,7 +961,7 @@ details[open]::details-content {
     }
 }
 
-.node:active {
+.node:active:not(.no-active) {
     cursor: grab;
 }
 
@@ -1222,7 +1222,7 @@ textarea::placeholder {
                     <details class="selection states" id="states" open>
                         <summary class="selection-summary glass">states</summary>
                         <div class="selection-body">
-                            <div id="addState" class="state states glass">
+                            <div id="addState" class="state states glass no-active">
                                 <div class="leftright">Add State <button type="button" class="form-btn" onclick="StateData.addState()">==&gt;</button></div>
                                 <div class="leftright">Name: <input id="stateName" class="form-input-65" type="text" placeholder="name"></div>
                             </div>
@@ -1231,7 +1231,7 @@ textarea::placeholder {
                     <details class="selection triggers" id="triggers" open>
                         <summary class="selection-summary glass">triggers &amp; logic</summary>
                         <div class="selection-body">
-                            <div id="addTrigger" class="trigger triggers glass form-card-mb">
+                            <div id="addTrigger" class="trigger triggers glass form-card-mb no-active">
                                 <div class="leftright">Add Trigger <button type="button" class="form-btn" onclick="TriggerData.addTrigger()">==&gt;</button></div>
                                 <div class="leftright">Name: <input id="triggerName" class="form-input-65" type="text" placeholder="name"></div><hr>
                                 <div class="leftright">Add Property: <button type="button" class="form-btn" onclick="TriggerData.addTriggerProperty()">+</button></div> 
@@ -1243,7 +1243,7 @@ textarea::placeholder {
                                 <div class="leftright form-row-mt">Name: <input id="triggerTemplateName" class="form-input-65" type="text" placeholder="DRIVER BTN"></div>
                             </div>
 
-                            <div class="not-block not-gate glass">
+                            <div class="not-block not-gate glass no-active">
                                 <div class="leftright">
                                     <span>NOT (!)</span>
                                     <button type="button" class="form-btn" onclick="NotBlock.spawn()">==&gt;</button>
@@ -1286,7 +1286,7 @@ textarea::placeholder {
                     <details class="selection subsystems" id="subsystems" open>
                         <summary class="selection-summary glass">subsystems</summary>
                         <div class="selection-body">
-                            <div id="addSubsystem" class="subsystem subsystems glass form-card-mb">
+                            <div id="addSubsystem" class="subsystem subsystems glass form-card-mb no-active">
                                 <div class="leftright">Add Subsystem <button type="button" class="form-btn" onclick="SubsystemData.addSubsystem()">==&gt;</button></div>
                                 <div class="leftright">Name: <input id="subsystemName" class="form-input-60" type="text" placeholder="name"></div><hr>
                                 <div class="leftright">Add Property: <button type="button" class="form-btn" onclick="SubsystemData.addSubsystemProperty()">+</button></div>
